@@ -1,0 +1,23 @@
+# Environment & Secrets
+backend/.env
+.env
+.env.local
+
+# Heavy raw downloads & generated SQLite DB (>100MB GitHub limit)
+data/raw/
+data/colleges.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+*.log
+.DS_Store

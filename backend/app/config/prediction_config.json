@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "cutoff_weighting": {
+    "latest_year_weight": 0.60,
+    "previous_year_weight": 0.40,
+    "description": "Expected percentile cutoff = 60% latest year + 40% previous year (falls back to single available year if only one exists)."
+  },
+  "percentile_margins": {
+    "safe_min_diff": 3.0,
+    "target_min_diff": -3.0,
+    "dream_min_diff": -8.0,
+    "description": "diff = student_percentile - expected_cutoff. Safe: >= +3.0; Target: [-3.0, +3.0); Dream: [-8.0, -3.0); excluded if < -8.0."
+  },
+  "rank_margins": {
+    "safe_max_ratio": 0.90,
+    "target_max_ratio": 1.15,
+    "dream_max_ratio": 1.45,
+    "description": "For JoSAA AIR rank predictions: ratio = student_rank / expected_closing_rank. Lower rank is better. Safe: <= 0.90; Target: (0.90, 1.15]; Dream: (1.15, 1.45]."
+  },
+  "ranking_default_weights": {
+    "cutoff_strength": 0.35,
+    "placements": 0.25,
+    "accreditation_nirf": 0.20,
+    "autonomy_momentum": 0.10,
+    "fee_value": 0.10
+  },
+  "momentum_thresholds": {
+    "rising_delta": 1.5,
+    "falling_delta": -1.5,
+    "description": "Rising if average top-branch cutoff rose >= +1.5 percentile points over the last 2 years (or college became newly autonomous in 2025/2026); Falling if <= -1.5; Stable otherwise."
+  }
+}
